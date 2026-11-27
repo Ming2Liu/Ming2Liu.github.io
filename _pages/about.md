@@ -84,7 +84,7 @@ I welcome expressions of interest from highly motivated PhD candidates, postdoct
 
 Recent News
 ======
-* Dec, 2026: My PhD student, Chinmaya Kaundanya, successfully defended his viva voce examination.
+* Dec, 2026: My PhD student, Chinmaya Kaundanya, successfully defended his [viva voce examination](http://ming2liu.github.io/files/chinmaya-viva.jpg) today.
 * Nov, 2026: I have been awarded the Senior Fellow of the Higher Education Academy (SFHEA).
 * Nov, 2026: Our paper [“Machine Learning in Micromobility: A Systematic Review of Datasets, Techniques, and Applications”](https://ieeexplore.ieee.org/document/11775023) has been accepted for the IEEE Transactions on Intelligent Vehicles.
 * Oct, 2026: Two of our papers have been accepted at AICS 2026.
