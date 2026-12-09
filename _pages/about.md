@@ -84,6 +84,7 @@ I welcome expressions of interest from highly motivated PhD candidates, postdoct
 
 Recent News
 ======
+* Dec, 2026: I welcome enquiries from prospective CSC PhD applicants to join my group at DCU in autumn 2027. The DCU internal deadline is 12 February 2027. See the [poster](http://ming2liu.github.io/files/csc_2027.jpg) for funding and application details.
 * Dec, 2026: One conference paper has been accepted by the 22nd International Conference on Computer Vision Theory and Applications.
 * Dec, 2026: My PhD student, Chinmaya Kaundanya, successfully defended his [viva voce examination](http://ming2liu.github.io/files/chinmaya-viva.jpg) today.
 * Nov, 2026: I have been awarded the Senior Fellow of the Higher Education Academy (SFHEA).
